@@ -1,18 +1,24 @@
 cff-version: 1.2.0
 message: "If you use this reproducibility package, please cite the accompanying IEEE T-ASE manuscript."
 title: "AgriIMS: Crop-Aware Multi-Agent Reinforcement Learning for Coordinated Hybrid VLC/RF Automation in Controlled Environment Agriculture"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-29
 url: "https://github.com/kotobuki09/AgriIMS-TASE"
 license: MIT
 authors:
   - family-names: Ngo
     given-names: Trung Kien
-    affiliation: "Hanoi School of Business and Management, Vietnam National University, Hanoi"
+    affiliation: "ERA Lab (Emerging & Responsible Agentic Systems) and Hanoi School of Business and Management, Vietnam National University, Hanoi"
     email: kiennt@hsb.edu.vn
-  - family-names: Vuong
-    given-names: Thi Nhung
-    affiliation: "Hanoi School of Business and Management, Vietnam National University, Hanoi"
-  - family-names: Tran
-    given-names: Ngoc Ca
-    affiliation: "Hanoi School of Business and Management, Vietnam National University, Hanoi"
+  - family-names: Nguyen
+    given-names: Duc Nhan
+    affiliation: "ERA Lab (Emerging & Responsible Agentic Systems) and Hanoi School of Business and Management, Vietnam National University, Hanoi"
+    email: nhannd@hsb.edu.vn
+  - family-names: Nguyen
+    given-names: Van Trang
+    affiliation: "ERA Lab (Emerging & Responsible Agentic Systems) and Hanoi School of Business and Management, Vietnam National University, Hanoi"
+    email: trangnv@hsb.edu.vn
+  - family-names: Nguyen
+    given-names: Thanh Quang
+    affiliation: "ERA Lab (Emerging & Responsible Agentic Systems) and Hanoi School of Business and Management, Vietnam National University, Hanoi"
+    email: quangnt@hsb.edu.vn
