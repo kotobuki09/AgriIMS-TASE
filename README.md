@@ -1,10 +1,10 @@
-# AgriIMS: Reproducibility Artifact (`v1.0.1`)
+# AgriIMS: Reproducibility Artifact (`v1.0.2`)
 
 Code, deterministic seed protocol, and raw 10-seed simulation outputs accompanying the **IEEE Transactions on Automation Science and Engineering (IEEE T-ASE)** manuscript:
 
 > **AgriIMS: Crop-Aware Multi-Agent Reinforcement Learning for Coordinated Hybrid VLC/RF Automation in Controlled Environment Agriculture**  
 > Trung Kien Ngo, Duc Nhan Nguyen, Van Trang Nguyen, and Thanh Quang Nguyen  
-> ERA Lab (Emerging & Responsible Agentic Systems, [eralab.si](https://eralab.si/)) and Hanoi School of Business and Management, Vietnam National University, Hanoi
+> Hanoi School of Business and Management, Vietnam National University, Hanoi, Vietnam
 
 ## Repository Layout
 
